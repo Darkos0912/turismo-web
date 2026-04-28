@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/styles.css">
+    <title>Blog</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <h1>Blog</h1>
+            <ul class="menu">
+                <li> <a href="../index.html">Inicio</a> </li>
+                <li> <a href="./destinos.html">Destinos</a> </li>
+                <li><a href="./agencias.html">Agencias</a></li>
+                <li><a href="./contacto.html">Contacto</a></li>
+                <li><a href="./precios.html">Precios</a></li>
+                <li><a href="./blog.html">Blog</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- FILTROS -->
+        <section class="blog-filtros">
+
+            <input type="radio" name="tag" id="todos" checked>
+            <input type="radio" name="tag" id="aventura">
+            <input type="radio" name="tag" id="cultura">
+
+            <div class="tags">
+                <label for="todos">Todos</label>
+                <label for="aventura">Aventura</label>
+                <label for="cultura">Cultura</label>
+            </div>
+
+            <!-- GRID REVISTA -->
+            <div class="blog-grid">
+
+                <article class="post aventura">
+                    <img src="../img/cultural1.jpg">
+                    <h2>Explorando montañas</h2>
+                </article>
+
+                <article class="post cultura">
+                    <img src="../img/naturaleza2.jpg">
+                    <h2>Historia del norte</h2>
+                </article>
+
+                <article class="post aventura">
+                    <img src="../img/playa3.jpg">
+                    <h2>Rutas extremas</h2>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- COMENTARIOS -->
+        <section class="comentarios">
+
+            <div class="comentario">
+                <p>Excelente artículo!</p>
+            </div>
+
+            <div class="comentario">
+                <p>Me dieron ganas de viajar</p>
+            </div>
+
+        </section>
+    </main>
+
+
+</body>
+
+</html>

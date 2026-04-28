@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/styles.css">
+    <title>Document</title>
+</head>
+<body>
+    
+    <header>
+        <nav>
+            <h1>Destinos</h1>
+            <ul class="menu">
+                <li> <a href="../index.html">Inicio</a> </li>
+                <li> <a href="./destinos.html">Destinos</a> </li>
+                <li><a href="./agencias.html">Agencias</a></li>
+                <li><a href="./contacto.html">Contacto</a></li>
+                <li><a href="./precios.html">Precios</a></li>
+                <li><a href="./blog.html">Blog</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="filtros">
+        <input type="radio" name="filtro" id="all" checked>
+        <input type="radio" name="filtro" id="cultural" >
+        <input type="radio" name="filtro" id="naturaleza" >
+        <input type="radio" name="filtro" id="playa" >
+
+        <div class="botones">
+            <label for="all">Todos</label>
+            <label for="cultural">Cultural</label>
+            <label for="naturaleza">Naturaleza</label>
+            <label for="playa">Playa</label>
+        </div>
+
+        <div class="galeria">
+            <div class="item cultural">
+                <img src="../img/cultural1.jpg" alt="Cultural1">
+                <div class="overlay">
+                    <h3>Destino Cultural</h3>
+                </div>
+            </div>
+            <div class="item naturaleza">
+                <img src="../img/naturaleza2.jpg" alt="Naturaleza2">
+                <div class="overlay">
+                    <h3>Naturaleza</h3>
+                </div>
+            </div>
+            <div class="item playa">
+                <img src="../img/playa3.jpg" alt="Playa3">
+                <div class="overlay">
+                    <h3>Playa</h3>
+                </div>
+            </div>
+            <div class="item cultural">
+                <img src="../img/cultural4.jpg" alt="Cultural4">
+                <div class="overlay">
+                    <h3>Destino Cultural</h3>
+                </div>
+            </div>
+            <div class="item naturaleza">
+                <img src="../img/naturaleza5.jpg" alt="Naturaleza5">
+                <div class="overlay">
+                    <h3>Naturaleza</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="tabla">
+        <table>
+            <thead>
+                <tr>
+                    <th>Destino</th>
+                    <th>Precio</th>
+                    <th>Duración</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Jujuy</td>
+                    <td>$500</td>
+                    <td>3 días</td>
+                </tr>
+                <tr>
+                    <td>Salta</td>
+                    <td>$700</td>
+                    <td>5 días</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+</body>
+</html>

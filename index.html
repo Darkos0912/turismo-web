@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/styles.css">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>Turismo</h1>
+            <ul class="menu">
+                <li> <a href="./index.html">Inicio</a> </li>
+                <li> <a href="./views/destinos.html">Destinos</a> </li>
+                <li><a href="./views/agencias.html">Agencias</a></li>
+                <li><a href="./views/contacto.html">Contacto</a></li>
+                <li><a href="./views/precios.html">Precios</a></li>
+                <li><a href="./views/blog.html">Blog</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <video autoplay muted loop>
+                <source src="videos/turismo.mp4" type="video/mp4">
+            </video>
+            <div class="hero-text">
+                <h2>Explorá el mundo</h2>
+            </div>
+        </section>
+
+        <section class="cards">
+            <div class="card">Destino 1</div>
+            <div class="card">Destino 2</div>
+            <div class="card">Destino 3</div>
+        </section>
+
+        <section class="contador">
+            <div class="contador-item">
+                <span class="numero">500+</span>
+                <p>Visitantes</p>
+            </div>
+            <div class="contador-item">
+                <span class="numero">120</span>
+                <p>Destinos</p>
+            </div>
+        </section>
+
+        <section class="testimonios">
+            <input type="radio" name=" slider" id="1">
+            <input type="radio" name=" slider" id="2">
+            <input type="radio" name=" slider" id="3">
+
+            <div class="slides">
+                <div class="slide">
+                    <p>"Increible experiencia"</p>
+                </div>
+                <div class="slide">
+                    <p>"El mejor viaje de mi vida"</p>
+                </div>
+                <div class="slide">
+                    <p>"Totalmente recomendado"</p>
+                </div>
+            </div>
+
+            <div class="controls">
+                <label for="t1"></label>
+                <label for="t2"></label>
+                <label for="t3"></label>
+            </div>
+
+        </section>
+
+        <section class="newsletter">
+            <h2>Suscribite</h2>
+            <form>
+                <input type="email" placeholder="Tu email" required>
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="mapa">
+            <iframe 
+                src=""
+                width="100%"
+                height="300"
+                style="border:0"
+                allowfullscreen=""
+                loading="lazy">
+            </iframe>
+        </div>
+        <p>2026 Turismo</p>
+    </footer>
+</body>
+</html>
