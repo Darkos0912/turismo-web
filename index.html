@@ -1,14 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
     <link rel="stylesheet" href="./css/styles.css">
     <title>Document</title>
 </head>
+
 <body>
     <header>
-        <nav>
+        <!--<nav>
             <h1>Turismo</h1>
             <ul class="menu">
                 <li> <a href="./index.html">Inicio</a> </li>
@@ -18,25 +22,116 @@
                 <li><a href="./views/precios.html">Precios</a></li>
                 <li><a href="./views/blog.html">Blog</a></li>
             </ul>
+        </nav>-->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+
+                <a class="navbar-brand" href="#">Turismo</a>
+
+                <!-- BOTÓN MOBILE -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- MENÚ -->
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Inicio</a>
+                        </li>
+
+                        <!-- DROPDOWN -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="./views/destinos.html" data-bs-toggle="dropdown">
+                                Destinos
+                            </a>
+
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="./views/destinos.html">Jujuy</a></li>
+                                <li><a class="dropdown-item" href="./views/destinos.html">Salta</a></li>
+                                <li><a class="dropdown-item" href="./views/destinos.html">Tucumán</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="./views/agencias.html">Agencias</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="./views/contacto.html">Contacto</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="./views/precios.html">Precios</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="./views/blog.html">Blog</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="./views/phishing.html">Seguridad</a>
+                        </li>
+
+                    </ul>
+                </div>
+
+            </div>
         </nav>
     </header>
 
     <main>
-        <section class="hero">
+        <!-- Hero -->
+
+        <!--<section class="hero">
             <video autoplay muted loop>
                 <source src="videos/turismo.mp4" type="video/mp4">
             </video>
             <div class="hero-text">
                 <h2>Explorá el mundo</h2>
             </div>
+        </section>-->
+        <section class="hero d-flex align-items-center justify-content-center text-center">
+
+            <video autoplay muted loop class="hero-video">
+                <source src="./videos/turismo.mp4" type="video/mp4">
+            </video>
+
+            <div class="hero-contenido">
+                <h1 id="titulo-hero">Explorá el mundo</h1>
+                <p id="subtitulo-hero">Viví experiencias únicas</p>
+                <a href="#" class="btn btn-primary mt-3">Ver destinos</a>
+            </div>
+
         </section>
 
+        <!-- Hero -->
+
+        <!-- Cards -->
         <section class="cards">
-            <div class="card">Destino 1</div>
-            <div class="card">Destino 2</div>
-            <div class="card">Destino 3</div>
+
+            <div class="card">
+                <img src="img/cultural1.jpg" alt="Destino 1">
+                <h3>Destino 1</h3>
+            </div>
+
+            <div class="card">
+                <img src="img/naturaleza2.jpg" alt="Destino 2">
+                <h3>Destino 2</h3>
+            </div>
+
+            <div class="card">
+                <img src="img/playa3.jpg" alt="Destino 3">
+                <h3>Destino 3</h3>
+            </div>
+
         </section>
 
+
+        <!-- Cards -->
+
+        <!-- Contador 
         <section class="contador">
             <div class="contador-item">
                 <span class="numero">500+</span>
@@ -47,7 +142,34 @@
                 <p>Destinos</p>
             </div>
         </section>
+        Contador -->
 
+        <section class="contador container text-center my-5">
+
+            <div class="row">
+
+                <div class="col-md-4">
+                    <h2 class="numero" data-num="100">0</h2>
+                    <p>Turistas felices</p>
+                </div>
+
+                <div class="col-md-4">
+                    <h2 class="numero" data-num="50">0</h2>
+                    <p>Destinos</p>
+                </div>
+
+                <div class="col-md-4">
+                    <h2 class="numero" data-num="10">0</h2>
+                    <p>Años de experiencia</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Contador -->
+
+        <!-- Carrousel Testimonios 
         <section class="testimonios">
             <input type="radio" name=" slider" id="1">
             <input type="radio" name=" slider" id="2">
@@ -73,6 +195,50 @@
 
         </section>
 
+        Carrousel Testimonios -->
+
+        <section class="testimonios container my-5">
+
+            <h2 class="text-center mb-4">Lo que dicen nuestros viajeros</h2>
+
+            <div id="carouselTestimonios" class="carousel slide" data-bs-ride="carousel">
+
+                <div class="carousel-inner text-center">
+
+                    <div class="carousel-item active">
+                        <p>"Una experiencia increíble, volvería sin dudarlo."</p>
+                        <h5>- Juan Pérez</h5>
+                    </div>
+
+                    <div class="carousel-item">
+                        <p>"Los mejores destinos y atención excelente."</p>
+                        <h5>- María Gómez</h5>
+                    </div>
+
+                    <div class="carousel-item">
+                        <p>"Viajar con ellos fue lo mejor que hice."</p>
+                        <h5>- Carlos López</h5>
+                    </div>
+
+                </div>
+
+                <!-- BOTONES -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselTestimonios"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselTestimonios"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Carrousel Testimonios-->
+
         <section class="newsletter">
             <h2>Suscribite</h2>
             <form>
@@ -82,18 +248,60 @@
         </section>
     </main>
 
-    <footer>
+    <!-- <footer>
         <div class="mapa">
-            <iframe 
-                src=""
-                width="100%"
-                height="300"
-                style="border:0"
-                allowfullscreen=""
-                loading="lazy">
+            <iframe src="" width="100%" height="300" style="border:0" allowfullscreen="" loading="lazy">
             </iframe>
         </div>
         <p>2026 Turismo</p>
+    </footer> -->
+
+    <footer>
+
+        <div class="container">
+
+            <div class="row text-center text-md-start gy-4 align-items-start">
+
+                <!-- MAPA -->
+                <div class="col-md-4 mapa">
+                    <iframe src="https://www.google.com/maps?q=Jujuy&output=embed" width="100%" height="200"
+                        style="border:0;" loading="lazy">
+                    </iframe>
+                </div>
+
+                <!-- INFO -->
+                <div class="col-md-4 info-footer">
+                    <h4 class="titulo-footer">Turismo</h4>
+                    <p>Descubrí los mejores destinos del norte argentino.</p>
+                </div>
+
+                <!-- REDES -->
+                <div class="col-md-4 redes">
+
+                    <h5>Seguinos</h5>
+
+                    <div class="links-redes">
+                        <a href="#"><i class="bi bi-facebook"></i> Facebook</a>
+                        <a href="#"><i class="bi bi-instagram"></i> Instagram</a>
+                        <a href="#"><i class="bi bi-twitter"></i> Twitter</a>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <hr class="linea-footer">
+
+            <p class="copy">© 2026 Turismo - Todos los derechos reservados</p>
+
+        </div>
+
     </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="/js/script.js"></script>
 </body>
+
 </html>
